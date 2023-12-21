@@ -27,6 +27,7 @@ In project folder you will find a file called `config-example.js`, create a copy
 * `mongodb.uriProd`: replace it with the link to your MongoDB instance
 * `session.secret`: replace it with a long random string
 * `domainName`: replace it with your domain name
+
 You can leave other settings untouched.
 ## Creating a User
 Create a user by running the following command:
