@@ -2,7 +2,7 @@
 This file storage service works similar to Yandex.Disk or Google Drive, allowing users to store, share, and access files from any device with an internet connection. This guide will walk you through the basics of using this service.
 
 # Setting Up an Account
-Currently user registration is not available, you will have to ask this service's host to create an account for you.
+To register a new account, you will require a single-use key. Request it from your host.
 
 # Filestorage Usage
 ## Folders and Files
