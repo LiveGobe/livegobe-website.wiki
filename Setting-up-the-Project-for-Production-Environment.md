@@ -30,6 +30,15 @@ In project folder you will find a file called `config-example.js`, create a copy
 
 You can leave other settings untouched.
 ## Creating a User
+
+### New Way
+Create single-use registration key by running the following command:
+
+`node ./misc/createRegistrationKey.js`
+
+Give registration key/link to user, then find newly created user on admin panel and add the following permissions: `admin` (for administrator users. gives access to everything) or `filestorage` (gives access to Filestorage only).
+
+### Old Way
 Create a user by running the following command:
 
 `node ./misc/createUser.js`
